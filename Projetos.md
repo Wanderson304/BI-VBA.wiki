@@ -5,5 +5,7 @@
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
 [Projeto - Agenda Telefonica](https://www.youtube.com/watch?v=KtsICyuVoYA&list=PLzvC9cY3K2t1EUHTMT0vcU56scI0XWeqH) <br>
 [Projeto - Cadastro de clientes](https://www.youtube.com/watch?v=SPLpOzSWAWQ&list=PL-3IEVbCHUDdVlZlz4HLm5VcSM_vDcxUO) <br>
+[Projeto - Controle de estoque. VBA com MySQL ](https://juliobattisti.com.br/loja/detalheproduto.asp?CodigoLivro=VID0000529
+) <br>
 
 **Outros**
