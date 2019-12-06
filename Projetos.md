@@ -7,5 +7,6 @@
 [Projeto - Cadastro de clientes](https://www.youtube.com/watch?v=SPLpOzSWAWQ&list=PL-3IEVbCHUDdVlZlz4HLm5VcSM_vDcxUO) <br>
 [Projeto - Controle de estoque. VBA com MySQL ](https://juliobattisti.com.br/loja/detalheproduto.asp?CodigoLivro=VID0000529
 ) <br>
+[Projeto - Crie Três Sistemas Completos com VBA no Excel](https://juliobattisti.com.br/loja/sdetalheproduto.asp?CodigoLivro=VID0000525) <br>
 
 **Outros**
