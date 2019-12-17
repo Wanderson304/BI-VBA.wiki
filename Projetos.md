@@ -9,5 +9,6 @@
 ) <br>
 [Projeto - Crie Três Sistemas Completos com VBA no Excel](https://juliobattisti.com.br/loja/sdetalheproduto.asp?CodigoLivro=VID0000525) <br>
 [VBA  - Cadastro de Clientes (Excel)](http://www.macoratti.net/10/10/vba_ccli.htm) <br>
+[VBA -  Procurando informações na Planilha (Método Find)](http://www.macoratti.net/12/09/vba_fxls1.htm) <br>
 
 **Outros**
