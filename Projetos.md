@@ -8,5 +8,6 @@
 [Projeto - Controle de estoque. VBA com MySQL ](https://juliobattisti.com.br/loja/detalheproduto.asp?CodigoLivro=VID0000529
 ) <br>
 [Projeto - Crie Três Sistemas Completos com VBA no Excel](https://juliobattisti.com.br/loja/sdetalheproduto.asp?CodigoLivro=VID0000525) <br>
+[VBA  - Cadastro de Clientes (Excel)](http://www.macoratti.net/10/10/vba_ccli.htm) <br>
 
 **Outros**
