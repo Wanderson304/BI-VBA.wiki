@@ -2,6 +2,7 @@
 
 [Projeto - Formulário de Cadastro VBA](https://www.youtube.com/watch?v=R3Ci37F6sAk&list=PLzvC9cY3K2t2H1t6kQf57TkofJCRTQFt9)- 
  OK <br>
+[Projeto - Criando Cadastro do Zero](https://www.youtube.com/watch?v=IBUPr8mgMzQ&list=PLrwHQFRyL4dSM6ldABkmvLxshR9Ib1pgE) <br>
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
 [Projeto - Controle de Estoque Completo no Excel](https://www.youtube.com/watch?v=_ebPqXfu_tY) <br>
 [Projeto - Agenda Telefonica](https://www.youtube.com/watch?v=KtsICyuVoYA&list=PLzvC9cY3K2t1EUHTMT0vcU56scI0XWeqH) <br>
