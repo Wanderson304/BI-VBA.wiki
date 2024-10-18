@@ -6,6 +6,7 @@
 [Projeto - Formulário de Cadastro VBA](https://www.youtube.com/watch?v=R3Ci37F6sAk&list=PLzvC9cY3K2t2H1t6kQf57TkofJCRTQFt9) - OK<br>
 [Projeto - Cadastro de clientes](https://www.youtube.com/watch?v=SPLpOzSWAWQ&list=PL-3IEVbCHUDdVlZlz4HLm5VcSM_vDcxUO) <br>
 [Projeto - SISTEMA DE CADASTRO VBA - COMPLETO](https://www.youtube.com/watch?v=uHofgrDur34) <br>
+[projeto - Fluxo de caixa AUTOMÁTICO com VBA e mini DASHBOARD](https://www.youtube.com/watch?v=juLZ2gUCOy8) <br>
 
 [Projeto - Criando Cadastro do Zero](https://www.youtube.com/watch?v=IBUPr8mgMzQ&list=PLrwHQFRyL4dSM6ldABkmvLxshR9Ib1pgE) <br>
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
