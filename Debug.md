@@ -1,0 +1,3 @@
+**Debug**
+
+[Debugando código](https://www.youtube.com/watch?v=RnZV0D2nWYs) - [[Em 00:40:00]] <br>
