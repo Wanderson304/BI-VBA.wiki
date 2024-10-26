@@ -4,7 +4,9 @@
  OK <br>
 
 [Projeto - Formulário de Cadastro VBA](https://www.youtube.com/watch?v=R3Ci37F6sAk&list=PLzvC9cY3K2t2H1t6kQf57TkofJCRTQFt9) - OK<br>
-[Criar formulário de Cadastro Completo | VBA](https://www.youtube.com/watch?v=GBCFl9wZ0fc) ... <br>
+[Cadastro com lançamento automático](https://www.youtube.com/watch?v=jxppouy6llU) - ... <br>
+[Como Criar um Formulário de Cadastro Automático No Excel | sem VBA](https://www.youtube.com/watch?v=Ss5mwNYloU4) <br>
+[Criar formulário de Cadastro Completo | VBA](https://www.youtube.com/watch?v=GBCFl9wZ0fc) <br>
 
 [Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) <br>
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
