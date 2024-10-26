@@ -5,4 +5,5 @@
 
 **Comandos**
 
+F5 - Executa o código <br>
 F8 - Para debugar o código <br>
