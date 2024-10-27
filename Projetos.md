@@ -12,6 +12,7 @@
 [Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) <br>
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 [Criando cadastro de Pedidos e Entregas](https://www.youtube.com/watch?v=yS4_-d-mjmw&list=PLVaBZDuNvidUHMKzGs2-OPBqocNASwN2r&index=2) <br>
+[Excel + Access - Sistema Multiusuário](https://www.youtube.com/playlist?list=PLJBkOTt1SzlC4aURa59VEaVtN0pkYaFO-) <br>
 
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
 [projeto - Agenda Telefonica](https://www.youtube.com/watch?v=KtsICyuVoYA&list=PLzvC9cY3K2t1EUHTMT0vcU56scI0XWeqH) <br>
@@ -19,6 +20,7 @@
 [Projeto - Cadastro de clientes](https://www.youtube.com/watch?v=SPLpOzSWAWQ&list=PL-3IEVbCHUDdVlZlz4HLm5VcSM_vDcxUO) <br>
 [Projeto - SISTEMA DE CADASTRO VBA - COMPLETO](https://www.youtube.com/watch?v=uHofgrDur34) <br>
 [projeto - Fluxo de caixa AUTOMÁTICO com VBA e mini DASHBOARD](https://www.youtube.com/watch?v=juLZ2gUCOy8) <br>
+[SCE - Sistema de Controle Empresarial](https://www.youtube.com/watch?v=6almCLeIOds&list=PLJBkOTt1SzlByjGmf4GP9W519BSsZXrvw) <br>
 
 [Projeto - Criando Cadastro do Zero](https://www.youtube.com/watch?v=IBUPr8mgMzQ&list=PLrwHQFRyL4dSM6ldABkmvLxshR9Ib1pgE) <br>
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
