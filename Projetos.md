@@ -22,6 +22,7 @@
 [projeto - Fluxo de caixa AUTOMÁTICO com VBA e mini DASHBOARD](https://www.youtube.com/watch?v=juLZ2gUCOy8) <br>
 [SCE - Sistema de Controle Empresarial](https://www.youtube.com/watch?v=6almCLeIOds&list=PLJBkOTt1SzlByjGmf4GP9W519BSsZXrvw) <br>
 [CEI - Controle de Estoque Industrial ](https://www.youtube.com/watch?v=wtb7gaFaw7E&list=PLJBkOTt1SzlARR4N5j4h_mxjOT4QLpyR_) <br>
+[Importar dados de arquivo XML - Cadastro de Clientes](https://www.youtube.com/watch?v=8dOSydZdqXA&list=PLJBkOTt1SzlBnUj0PQGvu-JDfnlTgKs53&index=3) <br>
 
 [Projeto - Criando Cadastro do Zero](https://www.youtube.com/watch?v=IBUPr8mgMzQ&list=PLrwHQFRyL4dSM6ldABkmvLxshR9Ib1pgE) <br>
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
