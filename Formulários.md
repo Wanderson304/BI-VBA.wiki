@@ -2,6 +2,7 @@
 
 [Macro para salvar entrada de Dados](https://youtube.com/shorts/huZRz1CCbqI?si=qk7eWjh_P-tykQiD) <br>
 [Como Fazer Formulário Automático no Excel para Cadastrar Informações na Planilha](https://www.youtube.com/watch?v=wn7QYCIBPbE) <br>
+[Aparência e controles de Formulário](https://www.youtube.com/playlist?list=PLJBkOTt1SzlCLeP_sE1-xYGFfRC0g3zVk) <br>
 
 [|FORMULÁRIO VBA #01| CAIXA DE LISTAGEM - VBA 4ALL](https://www.youtube.com/watch?v=In0uv699PE8&list=PLy6Xzm9gCivy-HvGCXvSFz69MVe_e4eXh&index=2) <br>
 [|FORMULÁRIO VBA #02| CAIXA DE COMBINAÇÃO - VBA 4ALL](https://www.youtube.com/watch?v=Tb249JTsVDI&list=PLy6Xzm9gCivy-HvGCXvSFz69MVe_e4eXh&index=4) <br>
