@@ -8,4 +8,4 @@
 [|FORMULÁRIO VBA #03| BOTÃO DE OPÇÃO/CAIXAS DE SELEÇÃO - VBA 4ALL](https://www.youtube.com/watch?v=BnTmWowg3wQ&list=PLy6Xzm9gCivy-HvGCXvSFz69MVe_e4eXh&index=5) <br>
 [|FORMULÁRIO VBA #04| CADASTRO DE VENDAS - VBA 4ALL](https://www.youtube.com/watch?v=doetcI5o3cQ&list=PLy6Xzm9gCivy-HvGCXvSFz69MVe_e4eXh&index=6) <br>
 
-[Formulários Excel VBA](https://www.youtube.com/playlist?list=PLY6asSDk-MyaFe1DJ1IfJhzwzmBlEaJBA) - [[Várias dicas]] <br>
+[Formulários Excel VBA](https://www.youtube.com/playlist?list=PLY6asSDk-MyaFe1DJ1IfJhzwzmBlEaJBA) - [[Várias exemplos]] <br>
