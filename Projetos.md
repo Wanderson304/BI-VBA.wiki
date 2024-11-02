@@ -3,9 +3,9 @@
 [Projeto - Formulário de Cadastro VBA](https://www.youtube.com/watch?v=R3Ci37F6sAk&list=PLzvC9cY3K2t2H1t6kQf57TkofJCRTQFt9)- 
  OK <br>
 
-[Projeto - Formulário de Cadastro VBA](https://www.youtube.com/watch?v=R3Ci37F6sAk&list=PLzvC9cY3K2t2H1t6kQf57TkofJCRTQFt9) - OK<br>
-[Cadastro com lançamento automático](https://www.youtube.com/watch?v=jxppouy6llU) - 15:15 - ... <br>
-[Como Criar um Formulário de Cadastro Automático No Excel | sem VBA](https://www.youtube.com/watch?v=Ss5mwNYloU4) <br>
+[Projeto - Formulário de Cadastro VBA](https://www.youtube.com/watch?v=R3Ci37F6sAk&list=PLzvC9cY3K2t2H1t6kQf57TkofJCRTQFt9) - OK <br>
+[Cadastro com lançamento automático](https://www.youtube.com/watch?v=jxppouy6llU) - OK <br>
+[Como Criar um Formulário de Cadastro Automático No Excel | sem VBA](https://www.youtube.com/watch?v=Ss5mwNYloU4) - ... <br>
 [Criar formulário de Cadastro Completo | VBA](https://www.youtube.com/watch?v=GBCFl9wZ0fc) <br>
 
 [Sistema de Pedidos](https://www.youtube.com/watch?v=29Un8j3PZdU&list=PLJBkOTt1SzlBfI18dXz8MPfIv2_qJixmS&index=3) <br>
