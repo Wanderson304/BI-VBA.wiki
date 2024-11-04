@@ -5,3 +5,4 @@
 [Tela de Login em VBA • UI UX Design](https://www.youtube.com/watch?v=f4cwngNeH3o&list=PLYdaOm0wOyVBJhicDK1xGcva8wqjVusaQ) <br>
 [Como criar uma tela de login UI no Excel VBA](https://www.youtube.com/watch?v=zrhgFjr3et4) <br>
 [Como criar uma tela de login moderna com nível de acesso no Excel VBA](https://www.youtube.com/watch?v=ddwF14PRfyQ) <br>
+[The AMAZING TRICK To Add Different User Security Rights to ANY Excel Sheet and User Login](https://www.youtube.com/watch?v=0ahYoy5L3ec) - [[Controle Avançado]]<br>
