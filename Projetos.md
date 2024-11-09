@@ -9,7 +9,7 @@
 [Criar formulário de Cadastro Completo | VBA](https://www.youtube.com/watch?v=GBCFl9wZ0fc) - [[BASE]] - OK <br>
 
 [Sistema de Pedidos](https://www.youtube.com/watch?v=29Un8j3PZdU&list=PLJBkOTt1SzlBfI18dXz8MPfIv2_qJixmS&index=3) - [[Exemplo]] - OK <br>
-[Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) - [[BASE]] - Aula 03 - 20:00 <br>
+[Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) - [[BASE]] - Aula 03 - 24:00 <br>
 [Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 
