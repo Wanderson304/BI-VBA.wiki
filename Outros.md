@@ -6,3 +6,4 @@
 [VBA - Várias dicas e customizações - II](https://www.youtube.com/watch?v=-VA075wT3so&list=PLGuLHj1SUQGfRuPDQQy5DsC79f05uUAci) - [[TOP]] <br>
 [Como Ocultando a Pasta de Trabalho ao exibir o formulário I- VBA](https://www.youtube.com/watch?v=mrn0olzWkxI) - [[TOP]]<br>
 [Como Ocultando a Pasta de Trabalho ao exibir o formulário II - VBA](https://www.youtube.com/watch?v=Yfq5LnaN8iQ) - [[TOP]]<br>
+[Importar dados de XML - Nfe](https://www.youtube.com/playlist?list=PLJBkOTt1SzlBnUj0PQGvu-JDfnlTgKs53) <br>
