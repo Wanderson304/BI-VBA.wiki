@@ -7,7 +7,7 @@
 ) <br>
 [Formulas Excel em Inglês](http://pt.excelfunctions.eu/) <br>
 [Fiscal Programador](https://www.instagram.com/fiscalprogramador/) - VBA para área fiscal <br>
-[programador VBA](https://www.programadorvba.com.br/) <br>
+[Programador VBA](https://www.programadorvba.com.br/) <br>
 [Excel Online Brasil](https://www.youtube.com/@ExcelOnlineBrasil) <br>
 [Automate Excel](https://www.automateexcel.com/automacro/) - [[TOP]] <br>
 
