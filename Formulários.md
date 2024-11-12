@@ -13,3 +13,7 @@
 
 [Formulários Excel VBA I](https://www.youtube.com/playlist?list=PLY6asSDk-MyaFe1DJ1IfJhzwzmBlEaJBA) - [[Várias exemplos]] <br>
 [Formulários Excel VBA II](https://www.youtube.com/watch?v=VWEi8tdj3Fo&list=PLbDvAYjpWJ7B05kKkUEbcKMDZFDzrT2hI) - [[Várias exemplos]] <br>
+
+**Outros**
+
+[Formulário de Registro de Dados no Excel](https://www.youtube.com/watch?v=Kq545B3q1K8&list=PLDe1-1k004jHMVpZojEaaUJit0NoLxx9t) <br>
