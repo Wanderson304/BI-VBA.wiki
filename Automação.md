@@ -2,3 +2,4 @@
 
 [Automação de Relatórios](https://www.youtube.com/playlist?list=PLcXX4w8bcLwazeUBwA-7tXhV6zYxnPBv0) <br>
 [Automatizar uma tarefa no Excel | Excel VBA | Varias dicas](https://www.youtube.com/watch?v=kIZcLud3goE&list=PLiM82y6_rRUEM5uI7t17XQRV6QopXq0F7&index=58) <br>
+[Como usar o Excel VBA para criar o bloco H do SPED Fiscal?](https://www.youtube.com/watch?v=xqT7vAYEDNQ) <br>
