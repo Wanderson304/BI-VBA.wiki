@@ -5,3 +5,4 @@
 [Como usar o Excel VBA para criar o bloco H do SPED Fiscal?](https://www.youtube.com/watch?v=xqT7vAYEDNQ) <br>
 [Como automatizar a importação de dados da NFe para dentro do Excel?](https://www.youtube.com/watch?v=n9EsUWCPGh8&t=12s) <br>
 [Importação XML NF-e Excel VBA](https://www.youtube.com/watch?v=ySWX96CGt1g) <br>
+[Como fazer uma conciliação de Notas com 1 clique | Excel VBA](https://www.youtube.com/watch?v=CwIfvsJmdQc) <br>
