@@ -13,6 +13,9 @@
 [Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 
+[Sistema Financeiro com Excel VBA](https://www.youtube.com/watch?v=w92GL69EOro&list=PLxNM4ef1BpxiQo9-kvK_QM7pSQFvzxAGx) <br>
+[Sistema de Gestão de Estoque](https://www.youtube.com/watch?v=-bdXv9nTAis&list=PLxNM4ef1BpxgVx1NEszZijQlc7W9oRiRq) <br>
+
 [Criando cadastro de Pedidos e Entregas](https://www.youtube.com/watch?v=yS4_-d-mjmw&list=PLVaBZDuNvidUHMKzGs2-OPBqocNASwN2r&index=2) <br>
 [Excel + Access - Sistema Multiusuário](https://www.youtube.com/playlist?list=PLJBkOTt1SzlC4aURa59VEaVtN0pkYaFO-) <br>
 
