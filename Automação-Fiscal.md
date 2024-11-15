@@ -1,6 +1,7 @@
 **Automação Fiscal**
 
 [Escola da Automação Fiscal](https://www.youtube.com/@escoladaautomacaofiscal) <br>
+[Fiscal Programador](https://www.instagram.com/fiscalprogramador/) - VBA para área fiscal - [Site](https://lucena-solutions.com/links-bio/?fbclid=PAZXh0bgNhZW0CMTEAAaaF0KkSt95MIk0qfUmOypSAuZQzIJvWDwUwtD19v9_DLo79RV5PM8HIDgc_aem_xKQLtETvhnXohhQ8y3bjnw)<br>
 
 [Como usar o Excel VBA para criar o bloco H do SPED Fiscal?](https://www.youtube.com/watch?v=xqT7vAYEDNQ) <br>
 [Como automatizar a importação de dados da NFe para dentro do Excel?](https://www.youtube.com/watch?v=n9EsUWCPGh8&t=12s) <br>
