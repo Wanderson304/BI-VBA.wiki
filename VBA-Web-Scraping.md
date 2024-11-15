@@ -1,5 +1,6 @@
 **VBA Web Scraping**
 
+[VBA com Web Scraping](https://www.youtube.com/watch?v=2qyZr5u09i0&list=PLYdaOm0wOyVCbMXRZJyiv-q_J2uWuBR4W) <br>
 [MÉTODO DE COMO MANIPULAR O NAVEGADOR EDGE OU GOOGLE CHROME](https://www.youtube.com/watch?v=NBKc06hpTow) <br>
 [Web Scraping com Excel VBA - Extraindo Dados de Sites com Varias Paginas](https://www.youtube.com/watch?v=gzZc5byJ3n4) <br>
 [O Jeito Mais Fácil de Buscar Informações na WEB com VBA (WebScraping com QueryTable)](https://www.youtube.com/watch?v=73EM5ivL1e4) <br>
