@@ -8,3 +8,4 @@
 [Como fazer uma conciliação de Notas com 1 clique | Excel VBA](https://www.youtube.com/watch?v=CwIfvsJmdQc) <br>
 [A MELHOR FUNÇÃO DO EXCEL PARA FAZER CONCILIAÇÃO CONTABIL/FISCAL AUTOMATIZADA](https://www.youtube.com/watch?v=G1slB8WraXc) <br>
 [Como Fazer Conciliação Financeira com o Power Query no Excel](https://www.youtube.com/watch?v=txyDU4fnIXw) <br>
+[Como associar os registros C100, C170 e C190 do SPED Fiscal de forma mais prática usando Excel VBA?](https://www.youtube.com/watch?v=lzB_vQlolEI) <br>
