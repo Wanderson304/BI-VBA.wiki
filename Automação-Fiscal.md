@@ -7,3 +7,4 @@
 [Importação XML NF-e Excel VBA](https://www.youtube.com/watch?v=ySWX96CGt1g) <br>
 [Como fazer uma conciliação de Notas com 1 clique | Excel VBA](https://www.youtube.com/watch?v=CwIfvsJmdQc) <br>
 [A MELHOR FUNÇÃO DO EXCEL PARA FAZER CONCILIAÇÃO CONTABIL/FISCAL AUTOMATIZADA](https://www.youtube.com/watch?v=G1slB8WraXc) <br>
+[Como Fazer Conciliação Financeira com o Power Query no Excel](https://www.youtube.com/watch?v=txyDU4fnIXw) <br>
