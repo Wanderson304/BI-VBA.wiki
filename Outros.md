@@ -7,3 +7,4 @@
 [Como Ocultando a Pasta de Trabalho ao exibir o formulário I- VBA](https://www.youtube.com/watch?v=mrn0olzWkxI) - [[TOP]]<br>
 [Como Ocultando a Pasta de Trabalho ao exibir o formulário II - VBA](https://www.youtube.com/watch?v=Yfq5LnaN8iQ) - [[TOP]]<br>
 [Importar dados de XML - Nfe](https://www.youtube.com/playlist?list=PLJBkOTt1SzlBnUj0PQGvu-JDfnlTgKs53) <br>
+[O Jeito Certo de Pegar a Última Linha ou Coluna Preenchida com VBA](https://www.youtube.com/watch?v=Mxdp66nLbO4) <br>
