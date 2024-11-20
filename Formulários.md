@@ -12,8 +12,8 @@
 [|FORMULÁRIO VBA #04| CADASTRO DE VENDAS - VBA 4ALL](https://www.youtube.com/watch?v=doetcI5o3cQ&list=PLy6Xzm9gCivy-HvGCXvSFz69MVe_e4eXh&index=6) <br>
 [USERFORM (Excel/VBA)](https://www.youtube.com/playlist?list=PLcXX4w8bcLwYgYtojyON4xjTuabuGusRM)
 
-[Formulários Excel VBA I](https://www.youtube.com/playlist?list=PLY6asSDk-MyaFe1DJ1IfJhzwzmBlEaJBA) - [[Várias exemplos]] <br>
-[Formulários Excel VBA II](https://www.youtube.com/watch?v=VWEi8tdj3Fo&list=PLbDvAYjpWJ7B05kKkUEbcKMDZFDzrT2hI) - [[Várias exemplos]] <br>
+[Formulários Excel VBA I](https://www.youtube.com/playlist?list=PLY6asSDk-MyaFe1DJ1IfJhzwzmBlEaJBA) - [[Vários exemplos]] <br>
+[Formulários Excel VBA II](https://www.youtube.com/watch?v=VWEi8tdj3Fo&list=PLbDvAYjpWJ7B05kKkUEbcKMDZFDzrT2hI) - [[Vários exemplos]] <br>
 
 **Outros**
 
