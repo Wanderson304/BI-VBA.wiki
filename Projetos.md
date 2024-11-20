@@ -14,9 +14,13 @@
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 [Controle Estoque](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQi7RLOLE4DW-YeknRq5m58) <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
+[Sistema de Agendamento](https://www.youtube.com/watch?v=fMp86pooahM&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=1&pp=iAQB) <br>
+[Sistema de cadastro de clientes Excel VBA](https://www.youtube.com/watch?v=yMtpxv_z63k&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=2) <br>
+[Sistema de agendamento com Excel VBA e Outlook](https://www.youtube.com/watch?v=nQYf1BL7mIc&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=3) <br>
+
+[Sistema de Cadastro de Produtos VBA Ui Design [EP01]](https://www.youtube.com/watch?v=utp5UcRmvgU) <br>
+[Sistema de Cadastro de Produtos VBA Ui Design [EP02]](https://www.youtube.com/watch?v=ksJGXM2Owug&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=5) <br>
+[Sistema de Cadastro de Produtos VBA Ui Design [EP03]](https://www.youtube.com/watch?v=vbpw_8drPkM&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=6) <br>
 
 [Design de Sistemas com Excel - VBA](https://www.youtube.com/watch?v=_W7dO5LVr2A&list=PLxNM4ef1BpxgHJATVpcEV5xepaetUwMtl&index=1) <br>
 [Sistema Financeiro com Excel VBA](https://www.youtube.com/watch?v=w92GL69EOro&list=PLxNM4ef1BpxiQo9-kvK_QM7pSQFvzxAGx) <br>
