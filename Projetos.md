@@ -12,6 +12,7 @@
 [Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) - [[BASE]] - Aula 06 - 19:00 <br>
 [Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
+[Controle Estoque](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQi7RLOLE4DW-YeknRq5m58) <br>
 
 [Design de Sistemas com Excel - VBA](https://www.youtube.com/watch?v=_W7dO5LVr2A&list=PLxNM4ef1BpxgHJATVpcEV5xepaetUwMtl&index=1) <br>
 [Sistema Financeiro com Excel VBA](https://www.youtube.com/watch?v=w92GL69EOro&list=PLxNM4ef1BpxiQo9-kvK_QM7pSQFvzxAGx) <br>
