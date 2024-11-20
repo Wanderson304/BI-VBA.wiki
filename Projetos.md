@@ -14,6 +14,10 @@
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
 [Controle Estoque](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQi7RLOLE4DW-YeknRq5m58) <br>
 
+[]() <br>
+[]() <br>
+[]() <br>
+
 [Design de Sistemas com Excel - VBA](https://www.youtube.com/watch?v=_W7dO5LVr2A&list=PLxNM4ef1BpxgHJATVpcEV5xepaetUwMtl&index=1) <br>
 [Sistema Financeiro com Excel VBA](https://www.youtube.com/watch?v=w92GL69EOro&list=PLxNM4ef1BpxiQo9-kvK_QM7pSQFvzxAGx) <br>
 [Sistema de Gestão de Estoque](https://www.youtube.com/watch?v=-bdXv9nTAis&list=PLxNM4ef1BpxgVx1NEszZijQlc7W9oRiRq) <br>
