@@ -22,6 +22,7 @@
 [Sistema de Cadastro de Produtos VBA Ui Design [EP02]](https://www.youtube.com/watch?v=ksJGXM2Owug&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=5) <br>
 [Sistema de Cadastro de Produtos VBA Ui Design [EP03]](https://www.youtube.com/watch?v=vbpw_8drPkM&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=6) <br>
 
+[Inventory Management form in Excel | Step by step complete tutorial](https://www.youtube.com/watch?v=wLi4LNCDDw8) <br>
 [Design de Sistemas com Excel - VBA](https://www.youtube.com/watch?v=_W7dO5LVr2A&list=PLxNM4ef1BpxgHJATVpcEV5xepaetUwMtl&index=1) <br>
 [Sistema Financeiro com Excel VBA](https://www.youtube.com/watch?v=w92GL69EOro&list=PLxNM4ef1BpxiQo9-kvK_QM7pSQFvzxAGx) <br>
 [Sistema de Gestão de Estoque](https://www.youtube.com/watch?v=-bdXv9nTAis&list=PLxNM4ef1BpxgVx1NEszZijQlc7W9oRiRq) <br>
