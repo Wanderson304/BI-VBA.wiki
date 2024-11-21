@@ -7,4 +7,5 @@
 [PDF com Excel VBA](https://www.youtube.com/playlist?list=PLY6asSDk-MyZOD_ce8CbnpUKF6Is1w4UN) <br>
 [Como Imprimir um Relatório do Excel e Gerar PDF com VBA](https://www.youtube.com/watch?v=7KChGlvKNPc) <br>
 [SUPER Suplemento Excel - Gerar PDF e Imprimir VBA FÁCIL em Lote](https://www.youtube.com/watch?v=qOw5rLgTC0M) <br>
+[[Projeto VBA - Gerador de Relatórios](https://www.youtube.com/playlist?list=PL_IGUiAOIUWfnoFk_WVcyfDHUFVUiW56I)](https://www.youtube.com/watch?v=cm5gnQgRV7Q&list=PL_IGUiAOIUWfnoFk_WVcyfDHUFVUiW56I&index=2) <br>
 
