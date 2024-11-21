@@ -12,5 +12,5 @@
 [Excel Online Brasil](https://www.youtube.com/@ExcelOnlineBrasil) <br>
 [Automate Excel](https://www.automateexcel.com/automacro/) - [[TOP]] <br>
 
-[KAnExcelExpert](https://www.youtube.com/@PKAnExcelExpert) Planilhas avançadas<br> 
+[PKAnExcelExpert](https://www.youtube.com/@PKAnExcelExpert) Planilhas avançadas<br> 
 [Excel For Freelancers](https://www.youtube.com/@ExcelForFreelancers) - Planilhas avançadas<br> 
