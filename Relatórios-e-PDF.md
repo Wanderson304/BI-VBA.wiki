@@ -1,8 +1,10 @@
 **Relatórios e PDF**
 
+[Relatório de cobrança Excel VBA](https://www.youtube.com/watch?v=Yrln2ZLdchU&list=PL2uOz4zDkhdbH96t4GFp09k9OMaQdJwOo&index=21) <br>
 [Como Gerar PDF | Excel VBA](https://www.youtube.com/watch?v=yTPXu8zwXOc) <br>
+
 [MACRO para salvar planilha em PDF e imprimir planilha](https://www.youtube.com/watch?v=DWuJpmDeIV8) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[PDF com Excel VBA](https://www.youtube.com/playlist?list=PLY6asSDk-MyZOD_ce8CbnpUKF6Is1w4UN) <br>
+[Como Imprimir um Relatório do Excel e Gerar PDF com VBA](https://www.youtube.com/watch?v=7KChGlvKNPc) <br>
+[SUPER Suplemento Excel - Gerar PDF e Imprimir VBA FÁCIL em Lote](https://www.youtube.com/watch?v=qOw5rLgTC0M) <br>
+
