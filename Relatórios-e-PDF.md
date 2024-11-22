@@ -1,5 +1,7 @@
 **Relatórios e PDF**
 
+Associado a [Como Automatizar Relatórios no Excel](https://www.youtube.com/watch?v=ISd1toCHS60) <br>
+
 [Relatório de cobrança Excel VBA](https://www.youtube.com/watch?v=Yrln2ZLdchU&list=PL2uOz4zDkhdbH96t4GFp09k9OMaQdJwOo&index=21) <br>
 [Como Gerar PDF | Excel VBA](https://www.youtube.com/watch?v=yTPXu8zwXOc) <br>
 
