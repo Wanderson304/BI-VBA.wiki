@@ -1,6 +1,6 @@
 **Relatórios e PDF**
 
-Associado a []() <br>
+Associado a [Automação](https://github.com/Wanderson304/BI-VBA/wiki/Automa%C3%A7%C3%A3o) <br>
 
 [Relatório de cobrança Excel VBA](https://www.youtube.com/watch?v=Yrln2ZLdchU&list=PL2uOz4zDkhdbH96t4GFp09k9OMaQdJwOo&index=21) <br>
 [Como Gerar PDF | Excel VBA](https://www.youtube.com/watch?v=yTPXu8zwXOc) <br>
