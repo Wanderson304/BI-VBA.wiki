@@ -5,3 +5,4 @@
 [MENU UI MODERNO EXCEL VBA USERFORM Part 2](https://www.youtube.com/watch?v=BSKp_lO079E) <br>
 [Menu em Formulário Excel VBA](https://www.youtube.com/playlist?list=PLY6asSDk-MyZw-b8EA66vh03R6jgOLzw4) <br>
 [Advance menu in excel userform (VBA)](https://www.youtube.com/watch?v=SuugAtbBE-g&t=394s) <br>
+[Menu Suspenso em Excel](https://youtube.com/shorts/etJu8waxNBo?si=WVLSAfgHP0V_W-Sg) <br>
