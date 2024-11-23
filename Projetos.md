@@ -13,8 +13,7 @@
 [Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) - Aula 2 - ... <br>
 [Formulário de Funcionários](https://www.youtube.com/playlist?list=PLrwHQFRyL4dSf-sflHrbyUwf0R7EczcmG) <br>
 [Formulário de Vendas](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQQLNQkSKNdtf0CUeBkeFHM) <br>
-[]() <br>
-[]() <br>
+[Coleção de projetos](https://www.youtube.com/watch?v=6z_mm7jN-7U&list=PLrwHQFRyL4dSM6ldABkmvLxshR9Ib1pgE&index=20) <br>
 
 
 [CRIANDO CADASTRO DE CLIENTE](https://www.youtube.com/playlist?list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) <br>
