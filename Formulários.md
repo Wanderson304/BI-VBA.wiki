@@ -17,4 +17,5 @@
 
 **Outros**
 
+[Formulário de entrada de dados VBA](https://www.youtube.com/watch?v=w23jekr8Gyg) <br>
 [Formulário de Registro de Dados no Excel](https://www.youtube.com/watch?v=Kq545B3q1K8&list=PLDe1-1k004jHMVpZojEaaUJit0NoLxx9t) <br>
