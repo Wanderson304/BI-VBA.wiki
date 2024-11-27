@@ -20,6 +20,7 @@
 [Controle Estoque](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQi7RLOLE4DW-YeknRq5m58) <br>
 [Controle de Máquinas](https://www.youtube.com/playlist?list=PLrwHQFRyL4dRnzwW_2-EOQiR_TdhgPqk1) <br>
 [programa com leitor de codigo de Barra](https://www.youtube.com/watch?v=sHIc0R-9mSk&list=PLrwHQFRyL4dQeWzJSih4B0K7IXwZVTaw-) <br>
+[Sistema Controle de Estoque](https://www.youtube.com/watch?v=V6vTVVd6kfA&list=PLY6asSDk-MyZbXet82V-y_1J-0O_LTUU-&index=93) <br>
 
 [Sistema de Agendamento](https://www.youtube.com/watch?v=fMp86pooahM&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=1&pp=iAQB) <br>
 [Sistema de cadastro de clientes Excel VBA](https://www.youtube.com/watch?v=yMtpxv_z63k&list=PLAucMT7C5knpCybD3kUyhM09h9NsjI0E1&index=2) <br>
