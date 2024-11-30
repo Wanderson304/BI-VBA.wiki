@@ -5,6 +5,7 @@
 [Busca de itens](https://www.youtube.com/watch?v=-IGh5KDtBZQ&list=PLJBkOTt1SzlCEwiS18xVuNo-S07sgZfAa) <br>
 [Como Fazer Barra de Pesquisa Interativa no Excel | Pintar, Realçar, Destacar Células Automaticamente](https://www.youtube.com/watch?v=DvIJx6mOXhA) <br>
 [Tela de Pesquisa com Filtro no Excel](https://www.youtube.com/watch?v=xDtnZRb0Wwk) <br>
+[Filtro Automático por PARTE do TEXTO em Listbox Excel VBA](https://www.youtube.com/watch?v=GjhMGfD_7D4) <br>
 
 [Como Filtrar ao Digitar no Excel | FILTRO Automático ao Digitar](https://www.youtube.com/watch?v=KXtc5Nsgpco) <br>
 [Barra de Pesquisa Mágica no Excel](https://www.youtube.com/watch?v=k1YrIvbNU0o) <br>
