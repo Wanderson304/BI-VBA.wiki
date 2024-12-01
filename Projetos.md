@@ -10,7 +10,7 @@
 
 [Sistema de Pedidos](https://www.youtube.com/watch?v=29Un8j3PZdU&list=PLJBkOTt1SzlBfI18dXz8MPfIv2_qJixmS&index=3) - [[Exemplo]] - OK <br>
 [Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) - [[BASE]] - OK  <br>
-[Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) - Aula 4 - 28:45 <br>
+[Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) - Aula 4 - 30:00 <br>
 [Formulário de Funcionários](https://www.youtube.com/playlist?list=PLrwHQFRyL4dSf-sflHrbyUwf0R7EczcmG) <br>
 [Formulário de Vendas](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQQLNQkSKNdtf0CUeBkeFHM) <br>
 [Cadastro do Zero Multi Usuario](https://www.youtube.com/playlist?list=PLrwHQFRyL4dRuYFPzkhgdfoBw5pqCMYOj) <br>
