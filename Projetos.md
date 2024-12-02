@@ -12,6 +12,8 @@
 [Cadastro de Clientes com Formulário no Excel](https://www.youtube.com/watch?v=HtsgTJYiINE&list=PLDe1-1k004jFWw4UuN0WUeOqkP2Y5twEP) - [[BASE]] - OK  <br>
 [Criando Cadastro de Clientes com Excel](https://www.youtube.com/watch?v=gatGMdSQ8lY&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy) - Aula 4 - 30:00 <br>
 [Formulário de Funcionários](https://www.youtube.com/playlist?list=PLrwHQFRyL4dSf-sflHrbyUwf0R7EczcmG) <br>
+[Controle Financeiro MS Excel + VBA](https://www.youtube.com/watch?v=vPc3033D41Q&list=PLcLB8vuf_QBkhawZxFQSNZF2If5Eh1GD1&index=2) <br>
+
 [Formulário de Vendas](https://www.youtube.com/playlist?list=PLrwHQFRyL4dQQLNQkSKNdtf0CUeBkeFHM) <br>
 [Cadastro do Zero Multi Usuario](https://www.youtube.com/playlist?list=PLrwHQFRyL4dRuYFPzkhgdfoBw5pqCMYOj) <br>
 [Coleção de projetos](https://www.youtube.com/watch?v=6z_mm7jN-7U&list=PLrwHQFRyL4dSM6ldABkmvLxshR9Ib1pgE&index=20) <br>
