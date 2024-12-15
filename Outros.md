@@ -9,3 +9,4 @@
 [Importar dados de XML - Nfe](https://www.youtube.com/playlist?list=PLJBkOTt1SzlBnUj0PQGvu-JDfnlTgKs53) <br>
 [O Jeito Certo de Pegar a Última Linha ou Coluna Preenchida com VBA](https://www.youtube.com/watch?v=Mxdp66nLbO4) <br>
 [Criando um Popup no Excel](https://www.youtube.com/watch?v=HvBGdmHQfAc) <br>
+[Encontrar ultima linha vazia e criar ID](https://www.youtube.com/watch?v=Usj1P6OYKsA&list=PLVaBZDuNvidXkJnCwWv-fw2R216Gokayy&index=4) A partir 15:00<br>
