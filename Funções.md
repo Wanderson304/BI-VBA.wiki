@@ -8,6 +8,7 @@
 [Function no VBA – Como Criar e Facilitar o seu Trabalho?](https://www.hashtagtreinamentos.com/function-no-vba) <br>
 [Aprenda a Criar uma Função no VBA para Facilitar seu Trabalho no Excel](https://www.youtube.com/watch?v=1Inz-lK2QUc) <br>
 [VBA ao Vivo (Fundamentos): Rotina ou Função](https://www.youtube.com/watch?v=EdwZwLmoN_c) <br>
+[VBA - Instrução Call (Cuidado)](https://www.youtube.com/watch?v=CIFZoSZMnQE) <br>
 
 
 
