@@ -6,9 +6,7 @@
 [Rotinas Public sub e Private sub | Entenda como funciona](https://www.youtube.com/watch?v=Qm5_RHN8n8Q) <br>
 [VBA 24 Criando uma rotina de pesquisa no VBA](https://www.youtube.com/watch?v=oejKSnSQ5q0) <br>
 [Aula Eventos VBA Excel](https://www.youtube.com/watch?v=sv-vl3r5p4I) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[O guia completo para o VBA Sub](https://excelmacromastery.com/excel-vba-sub/) <br>
+
 
 
