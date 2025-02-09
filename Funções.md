@@ -2,6 +2,8 @@
 
 [Doc Funções](https://learn.microsoft.com/pt-br/office/vba/language/reference/user-interface-help/function-statement) <br>
 
+Associado a [Subs-(Rotinas)](https://github.com/Wanderson304/BI-VBA/wiki/Subs-(Rotinas)) <br>
+
 [[Obs]]: usado para cálculos e programação nas celulas de planilhas
 
 [Criando sua própria função do Excel!? (Function no VBA)](https://www.youtube.com/watch?v=o9A-ZDsat-A) <br>
