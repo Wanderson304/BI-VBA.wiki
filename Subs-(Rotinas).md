@@ -1,5 +1,7 @@
 **Subs**
 
+[[Obs]]: usado para rotinas de automação e programação
+
 [Doc sub](https://learn.microsoft.com/pt-br/office/vba/language/reference/user-interface-help/sub-statement) <br>
 [doc Chamando os procedimentos Sub e Função](https://learn.microsoft.com/pt-br/office/vba/language/concepts/getting-started/calling-sub-and-function-procedures) <br>
 
