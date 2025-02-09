@@ -5,7 +5,7 @@
 
 Associado a [Funções](https://github.com/Wanderson304/BI-VBA/wiki/Fun%C3%A7%C3%B5es) <br>
 
-[[Obs]]: usado para rotinas de automação e programação
+[[Obs]]: usado para rotinas de automação e programação. É um conjunto de tarefas que acaba. <br>
 
 [Rotinas Public sub e Private sub | Entenda como funciona](https://www.youtube.com/watch?v=Qm5_RHN8n8Q) <br>
 [VBA 24 Criando uma rotina de pesquisa no VBA](https://www.youtube.com/watch?v=oejKSnSQ5q0) <br>
