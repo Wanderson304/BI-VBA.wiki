@@ -1,6 +1,7 @@
 **Funções**
 
 [Doc Funções](https://learn.microsoft.com/pt-br/office/vba/language/reference/user-interface-help/function-statement) <br>
+[Diferenças entre Sub e Function](https://www.tomasvasquez.com.br/artigos/sub_e_function.html) <br>
 
 Associado a [Subs-(Rotinas)](https://github.com/Wanderson304/BI-VBA/wiki/Subs-(Rotinas)) <br>
 
