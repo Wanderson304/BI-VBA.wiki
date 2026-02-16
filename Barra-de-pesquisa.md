@@ -1,5 +1,6 @@
 **Barra de pesquisa**
 
+[Filtro ao Digitar no Excel Passo a Passo | Filtro ao Digitar no Excel em Tempo Real](https://www.youtube.com/watch?v=240smrB3dro) - [[BASE]] <br>
 [Super PESQUISA no Excel | Pesquisar Textos, Números e Datas com TextBox VBA](https://www.youtube.com/watch?v=Y5rM2ZiyqEE) <br>
 [Barra de Pesquisa Mágica no Excel que você NUNCA viu | FILTRO AVANÇADO NO EXCEL](https://www.youtube.com/watch?v=38ur8ykoiNI) <br>
 [Busca de itens](https://www.youtube.com/watch?v=-IGh5KDtBZQ&list=PLJBkOTt1SzlCEwiS18xVuNo-S07sgZfAa) <br>
