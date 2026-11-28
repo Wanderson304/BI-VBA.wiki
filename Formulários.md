@@ -14,6 +14,7 @@
 
 [Formulários Excel VBA I](https://www.youtube.com/playlist?list=PLY6asSDk-MyaFe1DJ1IfJhzwzmBlEaJBA) - [[Vários exemplos]] <br>
 [Formulários Excel VBA II](https://www.youtube.com/watch?v=VWEi8tdj3Fo&list=PLbDvAYjpWJ7B05kKkUEbcKMDZFDzrT2hI) - [[Vários exemplos]] <br>
+[Adeus VBA? O Excel Agora Tem um Formulário de Cadastro!](https://www.youtube.com/watch?v=NtDtqmNyY5A) - 2026 - [[BASE]] <br>
 
 **Outros**
 
