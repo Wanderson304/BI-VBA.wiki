@@ -11,3 +11,4 @@
 [Como Filtrar ao Digitar no Excel | FILTRO Automático ao Digitar](https://www.youtube.com/watch?v=KXtc5Nsgpco) <br>
 [Barra de Pesquisa Mágica no Excel](https://www.youtube.com/watch?v=k1YrIvbNU0o) <br>
 [Barra de Pesquisa Mágica no Excel que você NUNCA viu | FILTRO AVANÇADO NO EXCEL](https://www.youtube.com/watch?v=38ur8ykoiNI) <br>
+[Como Fazer uma Barra de Pesquisa Automática no Excel para Filtra Tabelas Grande | VBA](https://www.youtube.com/watch?v=xBITLUOnYBM) - 2026 <br>
